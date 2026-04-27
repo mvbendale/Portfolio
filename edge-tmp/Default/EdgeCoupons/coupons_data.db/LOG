@@ -1,0 +1,5 @@
+2026/04/26-23:31:56.388 3dcc Creating DB D:\Data\Portfolio\edge-tmp\Default\EdgeCoupons/coupons_data.db since it was missing.
+2026/04/26-23:31:56.393 3dcc Reusing MANIFEST D:\Data\Portfolio\edge-tmp\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/04/26-23:31:56.413 3e08 Level-0 table #5: started
+2026/04/26-23:31:56.419 3e08 Level-0 table #5: 682121 bytes OK
+2026/04/26-23:31:56.421 3e08 Delete type=0 #3
